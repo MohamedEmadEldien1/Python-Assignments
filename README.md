@@ -1,23 +1,22 @@
-# 🐍 Python Assignments & Problem Solving Portfolio
+# Python assignments
 
-Welcome to my Python learning repository! This project contains a collection of practical assignments, exercises, and problem-solving notebooks covering foundational to intermediate Python concepts.
+The Python assignments from the Epsilon data science course, kept as Jupyter
+notebooks. Each notebook has the assignment questions as markdown cells and my
+solution in the code cells under them.
 
----
+## Notebooks
 
-## 📁 Contents & Structure
+| Notebook | Covers |
+| --- | --- |
+| `solution assignment 2.ipynb` | variables, `print()`, arithmetic, reading input with `input()` |
+| `solution assignment 3.ipynb` | integer, float and string input, comparisons, positive or negative, even or odd with both arithmetic and bitwise operators, divisibility, a small two-number calculator |
+| `solution assignment 4.1.ipynb` | arithmetic operators, circumference of a circle, perimeter of a rectangle, multi-line strings and escape characters, string indexing |
+| `solution assignment 4.2.ipynb` | string formatting, built-in functions, string methods, first and last name output |
+| `solution Assignment 5 python.ipynb` | lists: creating them, length, indexing and looping over them |
+| `solution Assignment 7.1 python.ipynb` | function practice: warmup and level 1 problems (lesser of two evens, animal crackers, makes twenty) |
+| `solution Assignment 7.2 python.ipynb` | functions: add two numbers, area of a circle, volume of a sphere, Celsius to Fahrenheit, season from a month, printing a list |
 
-* **`solution assignment 2.ipynb`**: Covers basic variable initialization, arithmetic operations, user input handling (`input()`), and simple math calculations.
-* **`solution assignment 3.ipynb`**: Focuses on string manipulation, slicing, string methods, and conditional checks (`if-elif-else`).
-* **`solution assignment 4.1.ipynb` & `solution assignment 4.2.ipynb`**: Advanced foundational exercises covering basic arithmetic, string indexing, formatting, built-in functions, and `if` conditions.
-* **`solution Assignment 5 python.ipynb`**: Deep dive into **Lists** and **For Loops**.
-* **`solution Assignment 7.1 python.ipynb` & `solution Assignment 7.2 python.ipynb`**: Functions practice exercises structured by difficulty levels, covering custom functions, return statements, and algorithm logic.
+## Running one
 
----
-
-## 🛠️ Tools & Environment
-* **Language:** Python 3
-* **Environment:** Jupyter Notebook / Google Colab
-* **Version Control:** Git & GitHub
-
----
-*Created with dedication as part of my continuous learning journey in programming and data science.* ❤️
+Open the notebook in Jupyter or Google Colab and run the cells from the top.
+The cells that call `input()` expect you to type a value when you run them.
